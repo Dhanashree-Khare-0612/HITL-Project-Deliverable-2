@@ -1,0 +1,74 @@
+<View>
+
+  <!-- Always-visible instructions -->
+  <View style="padding: 12px; background: #f5f7fa; margin-bottom: 15px;">
+    <Header value="IEMOCAP - Emotion in an utterance" size="4"/>
+    <Text name="intro"
+          value="Read the transcript of one spoken utterance and choose the emotion the SPEAKER expresses with these words. Choose exactly one label. If the text is too short or unclear, choose 'Cannot determine' instead of guessing."
+          selectionEnabled="false"/>
+  </View>
+
+  <Collapse>
+    <Panel value="Guidelines and decision rules">
+      <View style="padding: 12px;">
+        <Text name="rule1" value="1. Judge the speaker's emotion, not the topic and not your own reaction. Talking calmly about a sad topic is Neutral." selectionEnabled="false"/>
+        <Text name="rule2" value="2. If the words show no clear emotion, choose Neutral." selectionEnabled="false"/>
+        <Text name="rule3" value="3. Frustration directed at someone or something -> Angry. Tired, defeated frustration -> Sad. Unsure -> Other emotion." selectionEnabled="false"/>
+        <Text name="rule4" value="4. Sarcasm: choose the intended emotion (usually Angry) and tick 'Tone of voice needed' if unsure." selectionEnabled="false"/>
+        <Text name="rule5" value="5. Mixed emotions: choose the dominant one. If they are balanced, choose Cannot determine." selectionEnabled="false"/>
+        <Text name="rule6" value="6. Very short, garbled or ambiguous text (e.g. 'Yeah.', 'What?') -> Cannot determine." selectionEnabled="false"/>
+        <Text name="rule7" value="7. The text is an automatic transcript and may contain errors. Tick 'Transcript problem' if it looks wrong." selectionEnabled="false"/>
+        <Text name="rule8" value="8. Work on your own; do not discuss items with other annotators." selectionEnabled="false"/>
+      </View>
+    </Panel>
+
+    <Panel value="Label definitions">
+      <View style="padding: 12px;">
+        <Text name="def_neutral" value="Neutral: no clear emotion - calm statements, questions, information, small talk." selectionEnabled="false"/>
+        <Text name="def_happy" value="Happy / Excited: joy, enthusiasm, amusement, excitement, affection, relief." selectionEnabled="false"/>
+        <Text name="def_sad" value="Sad: sadness, disappointment, grief, loneliness, resignation, feeling hurt." selectionEnabled="false"/>
+        <Text name="def_angry" value="Angry: anger, irritation, annoyance, hostility, strong frustration aimed at someone or something." selectionEnabled="false"/>
+        <Text name="def_other" value="Other emotion: a clear emotion that is none of the above (e.g. fear, surprise, disgust)." selectionEnabled="false"/>
+        <Text name="def_cd" value="Cannot determine: too short, garbled or ambiguous to decide." selectionEnabled="false"/>
+      </View>
+    </Panel>
+
+    <Panel value="Examples and difficult cases">
+      <View style="padding: 12px;">
+        <Text name="ex1" value="'This is amazing, I can't believe we actually got the apartment!' -> Happy" selectionEnabled="false"/>
+        <Text name="ex2" value="'Don't you dare walk away from me while I'm talking to you.' -> Angry" selectionEnabled="false"/>
+        <Text name="ex3" value="'I just feel like nobody really needs me anymore.' -> Sad" selectionEnabled="false"/>
+        <Text name="ex4" value="'I'm taking the bus at eight, so I'll be there around nine.' -> Neutral" selectionEnabled="false"/>
+        <Text name="ex5" value="'The funeral is on Tuesday at the church on Main Street.' -> Neutral (sad topic, calm wording)" selectionEnabled="false"/>
+        <Text name="ex6" value="'Oh, wonderful. Another two hours in this line.' -> Angry (sarcasm; tick Tone of voice needed)" selectionEnabled="false"/>
+        <Text name="ex7" value="'Yeah.' -> Cannot determine" selectionEnabled="false"/>
+      </View>
+    </Panel>
+  </Collapse>
+
+  <!-- Item -->
+  <View style="margin-top: 20px; margin-bottom: 20px; padding: 16px; border-left: 4px solid #4a7bd0; background: #fafbff;">
+    <Header value="Utterance transcript" size="4"/>
+    <Text name="text" value="$text"/>
+  </View>
+
+  <!-- Response -->
+  <View style="padding: 20px; border: 1px solid #ddd; border-radius: 5px;">
+    <Header value="Which emotion does the speaker express?"/>
+    <Choices name="label" toName="text" choice="single" required="true" showInline="false">
+      <Choice value="Neutral" alias="neutral" hint="No clear emotion; calm statements, questions, information."/>
+      <Choice value="Happy / Excited" alias="happy" hint="Joy, enthusiasm, amusement, excitement, affection, relief."/>
+      <Choice value="Sad" alias="sad" hint="Sadness, disappointment, grief, loneliness, resignation."/>
+      <Choice value="Angry" alias="angry" hint="Anger, irritation, hostility, frustration aimed at someone/something."/>
+      <Choice value="Other emotion" alias="other" hint="A clear emotion that is none of the above (fear, surprise, disgust...)."/>
+      <Choice value="Cannot determine" alias="cannot_determine" hint="Too short, garbled or ambiguous to decide."/>
+    </Choices>
+
+    <Header value="Optional flags" size="5"/>
+    <Choices name="flags" toName="text" choice="multiple" showInline="true">
+      <Choice value="Tone of voice needed" alias="needs_audio" hint="Hearing the audio would probably change my answer."/>
+      <Choice value="Transcript problem" alias="transcript_problem" hint="The text looks wrong, cut off or nonsensical."/>
+    </Choices>
+  </View>
+
+</View>

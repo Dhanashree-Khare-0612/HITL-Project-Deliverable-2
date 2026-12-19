@@ -1,0 +1,28 @@
+,majority,weighted,filtered_majority,reference_label,text,review_reason
+iemocap:Ses01F_impro05_M027,neutral,neutral,neutral,neutral,with the amount of,
+iemocap:Ses01F_impro05_M031,neutral,neutral,neutral,neutral,"Oh, my name's Sean. Sean. Hi.",
+iemocap:Ses01F_script02_2_M037,neutral,neutral,neutral,sad,Maybe if you're with someone else too.,majority label differs from reference
+iemocap:Ses01F_script03_1_F022,angry,angry,angry,happy,"Oh, thank you, darling. The same applies to you too, except that if you so much as look at another woman, I'll kill you.",majority label differs from reference
+iemocap:Ses01M_script02_2_M037,other,other,other,sad,"No, no, I'm just like you. I thought it was going to be all rosy cheeks and the bills would pay themselves and the fish will always come.",majority label: other / cannot determine
+iemocap:Ses02F_script01_1_M043,neutral,neutral,neutral,neutral,I am thinking that way.,
+iemocap:Ses02M_impro02_F000,sad,sad,sad,sad,I don't want you to go.,
+iemocap:Ses02M_impro05_F023,cannot_determine,cannot_determine,cannot_determine,neutral,"And well, it's just to sort of help with the fact that you lost some of your possessions and we would rather do that than...",majority label: other / cannot determine
+iemocap:Ses02M_impro08_M017,neutral,neutral,neutral,neutral,"Right, I mean we might...",
+iemocap:Ses02M_impro08_M018,neutral,neutral,neutral,neutral,Okay.,
+iemocap:Ses03F_script02_1_M036,happy,happy,happy,happy,"I wouldn't miss this for anything. I mean, think about this. Okay, I know you're not interested, but just think about this for a minute.",
+iemocap:Ses03M_impro04_F032,neutral,neutral,neutral,neutral,2100,
+iemocap:Ses03M_impro04_M008,other,other,other,angry,I'm smarter than half the people I work for.,majority label: other / cannot determine
+iemocap:Ses03M_impro05b_M033,angry,angry,angry,angry,I will never do business with Ducks again.,
+iemocap:Ses03M_impro06_M013,sad,sad,sad,sad,And the car that he hit was a family.,
+iemocap:Ses03M_impro06_M022,angry,angry,angry,sad,He's supposed to be my best friend.,majority label differs from reference
+iemocap:Ses03M_script01_1_M006,neutral,neutral,neutral,sad,I guess he is.,majority label differs from reference
+iemocap:Ses03M_script01_2_M014,tie,other,tie,angry,"Larry, you bring her yourself! You know about all people gotta be... Wait, wait, wait! What do you mean, me above all?",tie between labels
+iemocap:Ses03M_script02_1_F010,neutral,neutral,neutral,angry,So let's go.,majority label differs from reference
+iemocap:Ses03M_script03_1_M005,neutral,neutral,neutral,angry,"Hello? Hello, what?",majority label differs from reference
+iemocap:Ses04F_impro02_F007,sad,sad,sad,sad,I have to do this. I don't want to leave. Do you think I want to miss seeing her grow up?,
+iemocap:Ses04F_impro03_M015,neutral,neutral,neutral,happy,Yeah,majority label differs from reference
+iemocap:Ses04F_impro03_M046,tie,other,tie,happy,"Yeah, I know, but it's, you know, maybe we'll get married. I don't know. It should be pretty...",tie between labels
+iemocap:Ses04F_impro07_F060,neutral,neutral,neutral,happy,Yeah!,majority label differs from reference
+iemocap:Ses04F_script02_1_F016,neutral,neutral,neutral,angry,I'm just not.,majority label differs from reference
+iemocap:Ses04F_script02_2_F046,sad,sad,sad,happy,"Oh, I'm beginning to think you might be right. I think this may be the spot after all. Augie, I'm sorry.",majority label differs from reference
+iemocap:Ses04F_script03_1_M025,other,other,other,happy,I don't mind what you do. See? You can paint yourself green all over.,majority label: other / cannot determine
